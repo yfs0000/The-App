@@ -105,9 +105,13 @@ Electronic subculture already has Letterboxd's raw ingredients: obsessive collec
 | Tastemaker accounts (Scorsese effect) | Selectors, record-store staff, radio hosts (NTS, Rinse) and scene writers keeping **public diaries** |
 | Cheap Pro tier, ad-light | ~€20/yr "Supporter" tier with no ads and full stats; part of it funds a scene fund (scene ethics matter) |
 
-## Flagship series: "My Favorite DJ"
+## Flagship series: "Every DJ Has a Favorite DJ"
 
-This is the main content series and the direct analog of Letterboxd's celebrity Four Favorites videos [W3, W4]. Each episode asks one DJ two questions: **"Who's your favorite DJ, and which set or mix proves it?"**
+This is the main content series and the direct analog of Letterboxd's celebrity Four Favorites videos [W3, W4]. The title is the premise: every DJ, however big, is first a fan of another DJ. Each episode, a DJ shares **their favorite DJ's favorite sets and mixes**: the recordings they keep going back to, and the exact moments that made them want to play.
+
+The core question: **"Who's your favorite DJ, and which sets of theirs should everyone hear?"**
+
+The title also works as a tagline, a hashtag (#EveryDJHasAFavoriteDJ) and an open prompt to the audience. Every fan who logs a set is joining in.
 
 **Episode format (45–60s, vertical, captions on):**
 1. Cold open, 3s: "My favorite DJ is…" with a beat before the name.
@@ -145,7 +149,7 @@ This turns the subculture's strongest norm (no phones, be present) into the prod
 
 1. **Ship the smallest loggable unit and the share card first.** Log a night in 3 taps (club → date → optional set and track ID → one line). Every log produces a 9:16 card ready for IG Stories. Letterboxd's loop rests on shareable artifacts [W1, W3]. **Target: a card share rate of 15% or more of logs.**
 2. **Launch "Four Records" as the signature feature.** It becomes the profile header and a separate shareable grid. It is the direct analog of Four Favorites, which became the internet-wide meme [W3]. **Seed it with 50 DJs before public launch.**
-3. **Launch the "My Favorite DJ" chain series (see Flagship series) at 2 episodes a week. Run "What's in the bag?" alongside it at 1 per week.** Shoot 20 or more clips per festival weekend (Dekmantel, Sónar, ADE, Movement, Unsound). Shoot at artist areas and record shops: one question, under 45 seconds, captions on, every clip ending with "What are yours?" This is a copy of the Four Favorites format, which reached 10M+ TikTok views [W3, W4]. **Budget: one camera person plus one producer. Pre-clear with artist management.**
+3. **Launch the "Every DJ Has a Favorite DJ" chain series (see Flagship series) at 2 episodes a week. Run "What's in the bag?" alongside it at 1 per week.** Shoot 20 or more clips per festival weekend (Dekmantel, Sónar, ADE, Movement, Unsound). Shoot at artist areas and record shops: one question, under 45 seconds, captions on, every clip ending with "What are yours?" This is a copy of the Four Favorites format, which reached 10M+ TikTok views [W3, W4]. **Budget: one camera person plus one producer. Pre-clear with artist management.**
 4. **Recruit 100 tastemaker diaries before going wide.** Recruit record-store clerks, resident DJs, radio hosts and scene journalists across 5 anchor cities (Berlin, London, Amsterdam, Detroit, Tbilisi or Mexico City). Public taste-maker accounts were Letterboxd's credibility layer [W5, W6]. Offer free lifetime Supporter status, not money.
 5. **Publish a weekly "Reviews of the weekend" pull-quote carousel.** Choose the 5 funniest or most moving user reviews per city, tagging the club and the reviewer. Letterboxd's marketing team does exactly this with in-app reviews [W1]. **Cadence: every Monday.**
 6. **Build programmatic pages from day one:** set, track ID, club, event, collective and label. Every page is public, indexable and fed by user logs. Hit "[DJ] [club] [date] set" and "track ID" search demand. Likely Letterboxd's silent SEO engine (unverified, see Unknowns).
